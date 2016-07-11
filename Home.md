@@ -8,3 +8,6 @@ Welcome to the linuxjourney wiki, Persian Edition.
 |Lesson content |محتویات درس   |
 |Quiz question  |سوالات آزمون  |
 |Answers        |پاسخ‌ها        |
+|Boot           |بوت           |
+|BIOS           |BIOS          |
+|Firmware       |فرم‌ویر        |
