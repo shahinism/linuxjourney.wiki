@@ -1,5 +1,7 @@
 Welcome to the linuxjourney wiki, Persian Edition.
 
+***
+
 |   English     |    فارسی     |
 |---------------|--------------|
 |Overview       |نگاه اجمالی   |
