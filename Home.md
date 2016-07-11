@@ -5,8 +5,8 @@ Welcome to the linuxjourney wiki, Persian Edition.
   <div id="dictionary">
      <table border="5">
           <tr>
-               <th align="center" width="300px">English</th>
-               <th align="center" width="300px">فارسی</th>
+               <th align="center" width="200px">English</th>
+               <th align="center" width="200px">فارسی</th>
           </tr>
           <tr>
                <td align="left">Overview</td>
