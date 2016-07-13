@@ -11,3 +11,4 @@ Welcome to the linuxjourney wiki, Persian Edition.
 |Boot           |بوت           |
 |BIOS           |BIOS          |
 |Firmware       |فرم‌ویر        |
+|Mount          |سوار          |
