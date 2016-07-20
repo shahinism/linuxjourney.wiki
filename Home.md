@@ -12,3 +12,4 @@ Welcome to the linuxjourney wiki, Persian Edition.
 |BIOS           |BIOS          |
 |Firmware       |فرم‌ویر        |
 |Mount          |سوار          |
+|Alias          |الیس          |
